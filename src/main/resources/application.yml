@@ -8,13 +8,19 @@ spring:
           uri: http://talentos:8081
           predicates:
             - Path=/api/talentos/**
+          filters:
+            - JwtFilter
 
         - id: bestiario
           uri: http://bestiario:8082
           predicates:
             - Path=/api/criaturas/**
+          filters:
+            - JwtFilter
 
         - id: core
           uri: http://core:8083
           predicates:
             - Path=/api/classes/**
+          filters:
+            - JwtFilter
